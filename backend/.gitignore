@@ -1,0 +1,10 @@
+node_modules
+# Keep environment variables out of version control
+.env
+google-key.json
+
+/src/generated/prisma
+# User-generated SOP PDFs (keep data/ for universities.json)
+data/sop/
+data/resume/
+data/documents/

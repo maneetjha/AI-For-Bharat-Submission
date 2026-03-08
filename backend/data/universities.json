@@ -1,0 +1,3122 @@
+[
+  {
+    "name": "Massachusetts Institute of Technology",
+    "aliases": [
+      "MIT",
+      "M.I.T."
+    ],
+    "country": "United States",
+    "location": "United States"
+  },
+  {
+    "name": "Stanford University",
+    "aliases": [
+      "Stanford"
+    ],
+    "country": "United States",
+    "location": "United States"
+  },
+  {
+    "name": "Harvard University",
+    "aliases": [
+      "Harvard"
+    ],
+    "country": "United States",
+    "location": "United States"
+  },
+  {
+    "name": "University of California, Berkeley",
+    "aliases": [
+      "UC Berkeley",
+      "Berkeley",
+      "Cal"
+    ],
+    "country": "United States",
+    "location": "United States"
+  },
+  {
+    "name": "University of Oxford",
+    "aliases": [
+      "Oxford"
+    ],
+    "country": "United Kingdom",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "University of Cambridge",
+    "aliases": [
+      "Cambridge"
+    ],
+    "country": "United Kingdom",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "California Institute of Technology",
+    "aliases": [
+      "Caltech",
+      "Cal Tech"
+    ],
+    "country": "United States",
+    "location": "United States"
+  },
+  {
+    "name": "Imperial College London",
+    "aliases": [
+      "Imperial",
+      "ICL"
+    ],
+    "country": "United Kingdom",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "ETH Zurich",
+    "aliases": [
+      "ETH",
+      "Swiss Federal Institute of Technology"
+    ],
+    "country": "Switzerland",
+    "location": "Switzerland"
+  },
+  {
+    "name": "University College London",
+    "aliases": [
+      "UCL"
+    ],
+    "country": "United Kingdom",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "University of Chicago",
+    "aliases": [
+      "UChicago",
+      "Chicago"
+    ],
+    "country": "United States",
+    "location": "United States"
+  },
+  {
+    "name": "University of Pennsylvania",
+    "aliases": [
+      "Penn",
+      "UPenn"
+    ],
+    "country": "United States",
+    "location": "United States"
+  },
+  {
+    "name": "Cornell University",
+    "aliases": [
+      "Cornell"
+    ],
+    "country": "United States",
+    "location": "United States"
+  },
+  {
+    "name": "University of Melbourne",
+    "aliases": [
+      "Melbourne"
+    ],
+    "country": "Australia",
+    "location": "Australia"
+  },
+  {
+    "name": "Yale University",
+    "aliases": [
+      "Yale"
+    ],
+    "country": "United States",
+    "location": "United States"
+  },
+  {
+    "name": "Peking University",
+    "aliases": [
+      "Peking",
+      "PKU"
+    ],
+    "country": "China",
+    "location": "China"
+  },
+  {
+    "name": "Princeton University",
+    "aliases": [
+      "Princeton"
+    ],
+    "country": "United States",
+    "location": "United States"
+  },
+  {
+    "name": "University of New South Wales",
+    "aliases": [
+      "UNSW",
+      "UNSW Sydney"
+    ],
+    "country": "Australia",
+    "location": "Australia"
+  },
+  {
+    "name": "University of Sydney",
+    "aliases": [
+      "Sydney"
+    ],
+    "country": "Australia",
+    "location": "Australia"
+  },
+  {
+    "name": "University of Toronto",
+    "aliases": [
+      "U of T",
+      "Toronto"
+    ],
+    "country": "Canada",
+    "location": "Canada"
+  },
+  {
+    "name": "University of Edinburgh",
+    "aliases": [
+      "Edinburgh"
+    ],
+    "country": "United Kingdom",
+    "location": "United Kingdom"
+  },
+  {
+    "name": "Columbia University",
+    "aliases": [
+      "Columbia"
+    ],
+    "country": "United States",
+    "location": "United States"
+  },
+  {
+    "name": "Université PSL",
+    "aliases": [
+      "PSL",
+      "Paris Sciences et Lettres"
+    ],
+    "country": "France",
+    "location": "France"
+  },
+  {
+    "name": "Tsinghua University",
+    "aliases": [
+      "Tsinghua"
+    ],
+    "country": "China",
+    "location": "China"
+  },
+  {
+    "name": "Nanyang Technological University",
+    "aliases": [
+      "NTU",
+      "Nanyang",
+      "NTU Singapore"
+    ],
+    "country": "Singapore",
+    "location": "Singapore"
+  },
+  {
+    "name": "National University of Singapore",
+    "aliases": [
+      "NUS",
+      "Singapore"
+    ],
+    "country": "Singapore",
+    "location": "Singapore"
+  },
+  {
+    "name": "Johns Hopkins University",
+    "aliases": [
+      "Johns Hopkins",
+      "JHU"
+    ],
+    "country": "United States",
+    "location": "United States"
+  },
+  {
+    "name": "University of Tokyo",
+    "aliases": [
+      "Tokyo",
+      "Todai",
+      "UTokyo"
+    ],
+    "country": "Japan",
+    "location": "Japan"
+  },
+  {
+    "name": "University of California, Los Angeles",
+    "aliases": [
+      "UCLA"
+    ],
+    "country": "United States",
+    "location": "United States"
+  },
+  {
+    "name": "McGill University",
+    "aliases": [
+      "McGill"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Manchester",
+    "aliases": [
+      "Manchester"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Michigan",
+    "aliases": [
+      "Michigan",
+      "U-M",
+      "UMich"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Hong Kong",
+    "aliases": [
+      "HKU",
+      "Hong Kong"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Australian National University",
+    "aliases": [
+      "ANU",
+      "Australian National"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "École Polytechnique Fédérale de Lausanne",
+    "aliases": [
+      "EPFL",
+      "Swiss Federal Institute of Technology Lausanne"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Northwestern University",
+    "aliases": [
+      "Northwestern"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Hong Kong University of Science and Technology",
+    "aliases": [
+      "HKUST"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "King's College London",
+    "aliases": [
+      "KCL",
+      "King's"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "London School of Economics and Political Science",
+    "aliases": [
+      "LSE",
+      "London School of Economics"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Seoul National University",
+    "aliases": [
+      "SNU",
+      "Seoul National"
+    ],
+    "location": "South Korea",
+    "country": "South Korea"
+  },
+  {
+    "name": "Monash University",
+    "aliases": [
+      "Monash"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "KAIST",
+    "aliases": [
+      "Korea Advanced Institute of Science and Technology"
+    ],
+    "location": "South Korea",
+    "country": "South Korea"
+  },
+  {
+    "name": "Delft University of Technology",
+    "aliases": [
+      "TU Delft",
+      "Delft"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Carnegie Mellon University",
+    "aliases": [
+      "CMU",
+      "Carnegie Mellon"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Amsterdam",
+    "aliases": [
+      "UvA",
+      "Amsterdam"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Technical University of Munich",
+    "aliases": [
+      "TUM",
+      "TU Munich"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Duke University",
+    "aliases": [
+      "Duke"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Sorbonne University",
+    "aliases": [
+      "Sorbonne"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Texas at Austin",
+    "aliases": [
+      "UT Austin",
+      "UT"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Université Paris-Saclay",
+    "aliases": [
+      "Paris-Saclay"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Washington",
+    "aliases": [
+      "UW",
+      "Washington"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Illinois Urbana-Champaign",
+    "aliases": [
+      "UIUC",
+      "Illinois",
+      "U of I"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "KU Leuven",
+    "aliases": [
+      "Katholieke Universiteit Leuven",
+      "Leuven"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Georgia Institute of Technology",
+    "aliases": [
+      "Georgia Tech",
+      "GT"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Wisconsin-Madison",
+    "aliases": [
+      "Wisconsin",
+      "UW-Madison"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of British Columbia",
+    "aliases": [
+      "UBC",
+      "British Columbia"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Lund University",
+    "aliases": [
+      "Lund",
+      "Lund Sweden"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "KTH Royal Institute of Technology",
+    "aliases": [
+      "KTH",
+      "Royal Institute of Technology Stockholm"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Zurich",
+    "aliases": [
+      "UZH",
+      "Zurich"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "New York University",
+    "aliases": [
+      "NYU"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of California, San Diego",
+    "aliases": [
+      "UCSD",
+      "UC San Diego"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Brown University",
+    "aliases": [
+      "Brown"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Boston University",
+    "aliases": [
+      "BU",
+      "Boston University"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Pennsylvania State University",
+    "aliases": [
+      "Penn State",
+      "PSU"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of North Carolina at Chapel Hill",
+    "aliases": [
+      "UNC",
+      "North Carolina",
+      "Chapel Hill"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Ohio State University",
+    "aliases": [
+      "OSU Ohio",
+      "Ohio State"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Southern California",
+    "aliases": [
+      "USC",
+      "Southern California"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Maryland, College Park",
+    "aliases": [
+      "UMD",
+      "Maryland"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Minnesota",
+    "aliases": [
+      "Minnesota",
+      "UMN"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Florida",
+    "aliases": [
+      "Florida",
+      "UF"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Pittsburgh",
+    "aliases": [
+      "Pitt",
+      "Pittsburgh"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Purdue University",
+    "aliases": [
+      "Purdue"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Rice University",
+    "aliases": [
+      "Rice"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Virginia",
+    "aliases": [
+      "Virginia"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Vanderbilt University",
+    "aliases": [
+      "Vanderbilt"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Emory University",
+    "aliases": [
+      "Emory"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Case Western Reserve University",
+    "aliases": [
+      "Case Western",
+      "CWRU"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Boston College",
+    "aliases": [
+      "BC",
+      "Boston College"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Notre Dame",
+    "aliases": [
+      "Notre Dame"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Georgetown University",
+    "aliases": [
+      "Georgetown"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Rochester",
+    "aliases": [
+      "Rochester"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of California, Davis",
+    "aliases": [
+      "UC Davis",
+      "Davis"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of California, Irvine",
+    "aliases": [
+      "UC Irvine",
+      "UCI",
+      "Irvine"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of California, Santa Barbara",
+    "aliases": [
+      "UC Santa Barbara",
+      "UCSB"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Colorado Boulder",
+    "aliases": [
+      "Colorado",
+      "CU Boulder"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Arizona State University",
+    "aliases": [
+      "ASU",
+      "Arizona State"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Arizona",
+    "aliases": [
+      "Arizona",
+      "U of A"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Utah",
+    "aliases": [
+      "Utah"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Texas A&M University",
+    "aliases": [
+      "Texas A&M",
+      "TAMU"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Iowa",
+    "aliases": [
+      "Iowa"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Michigan State University",
+    "aliases": [
+      "Michigan State",
+      "MSU"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "North Carolina State University",
+    "aliases": [
+      "NC State",
+      "NCSU"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Indiana University Bloomington",
+    "aliases": [
+      "Indiana",
+      "IU",
+      "Bloomington"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Massachusetts Amherst",
+    "aliases": [
+      "UMass",
+      "UMass Amherst",
+      "Amherst"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Rutgers University",
+    "aliases": [
+      "Rutgers",
+      "Rutgers New Brunswick"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Connecticut",
+    "aliases": [
+      "UConn",
+      "Connecticut"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Delaware",
+    "aliases": [
+      "Delaware",
+      "UDel"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Florida State University",
+    "aliases": [
+      "Florida State",
+      "FSU"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Georgia",
+    "aliases": [
+      "Georgia",
+      "UGA"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Kansas",
+    "aliases": [
+      "Kansas",
+      "KU"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Kentucky",
+    "aliases": [
+      "Kentucky",
+      "UK"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Louisiana State University",
+    "aliases": [
+      "LSU",
+      "Louisiana State"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Miami",
+    "aliases": [
+      "Miami",
+      "UMiami"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Missouri",
+    "aliases": [
+      "Missouri",
+      "Mizzou"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Nebraska-Lincoln",
+    "aliases": [
+      "Nebraska",
+      "UNL"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of New Mexico",
+    "aliases": [
+      "New Mexico",
+      "UNM"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Oklahoma State University",
+    "aliases": [
+      "Oklahoma State",
+      "OSU Oklahoma"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Oklahoma",
+    "aliases": [
+      "Oklahoma",
+      "OU"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Oregon State University",
+    "aliases": [
+      "Oregon State",
+      "OSU Oregon"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Oregon",
+    "aliases": [
+      "Oregon",
+      "UO"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of South Carolina",
+    "aliases": [
+      "South Carolina",
+      "USC Carolina"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Tennessee",
+    "aliases": [
+      "Tennessee",
+      "UTK"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Texas Tech University",
+    "aliases": [
+      "Texas Tech",
+      "TTU"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Houston",
+    "aliases": [
+      "Houston",
+      "UH"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Virginia Tech",
+    "aliases": [
+      "Virginia Tech",
+      "VT"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Washington State University",
+    "aliases": [
+      "Washington State",
+      "WSU"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Cincinnati",
+    "aliases": [
+      "Cincinnati",
+      "UC"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Syracuse University",
+    "aliases": [
+      "Syracuse"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Tulane University",
+    "aliases": [
+      "Tulane"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Miami (Florida)",
+    "aliases": [
+      "Miami Florida"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Dartmouth College",
+    "aliases": [
+      "Dartmouth"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "William & Mary",
+    "aliases": [
+      "William and Mary",
+      "W&M"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Waterloo",
+    "aliases": [
+      "Waterloo"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "McMaster University",
+    "aliases": [
+      "McMaster"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Alberta",
+    "aliases": [
+      "Alberta",
+      "U of A Canada"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Université de Montréal",
+    "aliases": [
+      "Montréal",
+      "UdeM"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Calgary",
+    "aliases": [
+      "Calgary"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Western University",
+    "aliases": [
+      "Western",
+      "Western Ontario"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Queen's University",
+    "aliases": [
+      "Queen's",
+      "Queen's University Canada"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Simon Fraser University",
+    "aliases": [
+      "SFU",
+      "Simon Fraser"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Dalhousie University",
+    "aliases": [
+      "Dalhousie"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Ottawa",
+    "aliases": [
+      "Ottawa",
+      "uOttawa"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Université Laval",
+    "aliases": [
+      "Laval",
+      "Quebec City"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Université du Québec à Montréal",
+    "aliases": [
+      "UQAM",
+      "Quebec Montreal"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "York University",
+    "aliases": [
+      "York",
+      "York Toronto"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Guelph",
+    "aliases": [
+      "Guelph"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Saskatchewan",
+    "aliases": [
+      "Saskatchewan",
+      "U of S"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Manitoba",
+    "aliases": [
+      "Manitoba"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Victoria",
+    "aliases": [
+      "Victoria BC",
+      "UVic"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Carleton University",
+    "aliases": [
+      "Carleton"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Concordia University",
+    "aliases": [
+      "Concordia",
+      "Concordia Montreal"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Ryerson University",
+    "aliases": [
+      "Ryerson",
+      "Toronto Metropolitan"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Bristol",
+    "aliases": [
+      "Bristol"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Warwick",
+    "aliases": [
+      "Warwick"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Southampton",
+    "aliases": [
+      "Southampton"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Glasgow",
+    "aliases": [
+      "Glasgow"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of St Andrews",
+    "aliases": [
+      "St Andrews",
+      "Saint Andrews"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Durham University",
+    "aliases": [
+      "Durham"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Leeds",
+    "aliases": [
+      "Leeds"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Sheffield",
+    "aliases": [
+      "Sheffield"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Birmingham",
+    "aliases": [
+      "Birmingham"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Nottingham",
+    "aliases": [
+      "Nottingham"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Liverpool",
+    "aliases": [
+      "Liverpool"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Aberdeen",
+    "aliases": [
+      "Aberdeen"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Exeter",
+    "aliases": [
+      "Exeter"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of York",
+    "aliases": [
+      "York UK",
+      "York England"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of East Anglia",
+    "aliases": [
+      "UEA",
+      "East Anglia"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Sussex",
+    "aliases": [
+      "Sussex"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Leicester",
+    "aliases": [
+      "Leicester"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Surrey",
+    "aliases": [
+      "Surrey"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Queen Mary University of London",
+    "aliases": [
+      "QMUL",
+      "Queen Mary"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "London School of Hygiene and Tropical Medicine",
+    "aliases": [
+      "LSHTM"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Lancaster University",
+    "aliases": [
+      "Lancaster"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Bath",
+    "aliases": [
+      "Bath"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Loughborough University",
+    "aliases": [
+      "Loughborough"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Reading",
+    "aliases": [
+      "Reading"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Strathclyde",
+    "aliases": [
+      "Strathclyde"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Dundee",
+    "aliases": [
+      "Dundee"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Newcastle University",
+    "aliases": [
+      "Newcastle UK",
+      "Newcastle upon Tyne"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Cardiff University",
+    "aliases": [
+      "Cardiff"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Wales",
+    "aliases": [
+      "Wales"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Queen's University Belfast",
+    "aliases": [
+      "Queen's Belfast",
+      "QUB"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Queensland",
+    "aliases": [
+      "UQ",
+      "Queensland"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Western Australia",
+    "aliases": [
+      "UWA",
+      "Western Australia"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Adelaide",
+    "aliases": [
+      "Adelaide"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Wollongong",
+    "aliases": [
+      "Wollongong",
+      "UOW"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Macquarie University",
+    "aliases": [
+      "Macquarie"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Queensland University of Technology",
+    "aliases": [
+      "QUT",
+      "Queensland Tech"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "RMIT University",
+    "aliases": [
+      "RMIT"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Technology Sydney",
+    "aliases": [
+      "UTS",
+      "Sydney Tech"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Curtin University",
+    "aliases": [
+      "Curtin"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Deakin University",
+    "aliases": [
+      "Deakin"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Newcastle Australia",
+    "aliases": [
+      "Newcastle Australia",
+      "UON"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Auckland",
+    "aliases": [
+      "Auckland"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Otago",
+    "aliases": [
+      "Otago"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Victoria University of Wellington",
+    "aliases": [
+      "Victoria Wellington",
+      "VUW"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Massey University",
+    "aliases": [
+      "Massey"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Canterbury",
+    "aliases": [
+      "Canterbury NZ",
+      "Christchurch NZ"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Ludwig-Maximilians-Universität München",
+    "aliases": [
+      "LMU Munich",
+      "LMU"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Ruprecht-Karls-Universität Heidelberg",
+    "aliases": [
+      "Heidelberg",
+      "University of Heidelberg"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Humboldt University of Berlin",
+    "aliases": [
+      "Humboldt",
+      "Berlin"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Technical University of Berlin",
+    "aliases": [
+      "TU Berlin"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "RWTH Aachen University",
+    "aliases": [
+      "RWTH Aachen",
+      "Aachen"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Freiburg",
+    "aliases": [
+      "Freiburg"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Göttingen",
+    "aliases": [
+      "Göttingen",
+      "Gottingen"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Bonn",
+    "aliases": [
+      "Bonn"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Hamburg",
+    "aliases": [
+      "Hamburg"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Cologne",
+    "aliases": [
+      "Cologne",
+      "Köln"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Goethe University Frankfurt",
+    "aliases": [
+      "Frankfurt",
+      "Goethe Frankfurt"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Stuttgart",
+    "aliases": [
+      "Stuttgart"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Erlangen-Nuremberg",
+    "aliases": [
+      "Erlangen",
+      "FAU"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Tübingen",
+    "aliases": [
+      "Tübingen",
+      "Tubingen"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Würzburg",
+    "aliases": [
+      "Würzburg",
+      "Wurzburg"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Münster",
+    "aliases": [
+      "Münster",
+      "Munster"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Leipzig",
+    "aliases": [
+      "Leipzig"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Strasbourg",
+    "aliases": [
+      "Strasbourg"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Sciences Po",
+    "aliases": [
+      "Science Po",
+      "Paris Institute of Political Studies"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "École Normale Supérieure",
+    "aliases": [
+      "ENS",
+      "Normale Sup"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Université Grenoble Alpes",
+    "aliases": [
+      "Grenoble Alpes",
+      "Grenoble"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Université Paris 1 Panthéon-Sorbonne",
+    "aliases": [
+      "Paris 1",
+      "Panthéon-Sorbonne"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Université Paris Cité",
+    "aliases": [
+      "Paris Cité"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Université Claude Bernard Lyon 1",
+    "aliases": [
+      "Lyon 1",
+      "Lyon"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Université de Bordeaux",
+    "aliases": [
+      "Bordeaux"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Université de Lille",
+    "aliases": [
+      "Lille"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Université de Toulouse",
+    "aliases": [
+      "Toulouse"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Université de Nantes",
+    "aliases": [
+      "Nantes"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Université de Rennes",
+    "aliases": [
+      "Rennes"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Université de Montpellier",
+    "aliases": [
+      "Montpellier"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Eindhoven University of Technology",
+    "aliases": [
+      "TU Eindhoven",
+      "Eindhoven"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Utrecht University",
+    "aliases": [
+      "Utrecht"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Leiden University",
+    "aliases": [
+      "Leiden"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Erasmus University Rotterdam",
+    "aliases": [
+      "Erasmus",
+      "Rotterdam"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Groningen",
+    "aliases": [
+      "Groningen",
+      "RUG"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Wageningen University & Research",
+    "aliases": [
+      "Wageningen"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Vrije Universiteit Amsterdam",
+    "aliases": [
+      "VU Amsterdam",
+      "VU"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Radboud University Nijmegen",
+    "aliases": [
+      "Radboud",
+      "Nijmegen"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Copenhagen",
+    "aliases": [
+      "Copenhagen"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Technical University of Denmark",
+    "aliases": [
+      "DTU",
+      "Denmark Technical"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Aarhus University",
+    "aliases": [
+      "Aarhus"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Oslo",
+    "aliases": [
+      "Oslo"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Norwegian University of Science and Technology",
+    "aliases": [
+      "NTNU",
+      "Trondheim"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Bergen",
+    "aliases": [
+      "Bergen"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Helsinki",
+    "aliases": [
+      "Helsinki"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Aalto University",
+    "aliases": [
+      "Aalto"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Uppsala University",
+    "aliases": [
+      "Uppsala"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Stockholm University",
+    "aliases": [
+      "Stockholm"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Chalmers University of Technology",
+    "aliases": [
+      "Chalmers",
+      "Gothenburg Tech"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Gothenburg",
+    "aliases": [
+      "Gothenburg",
+      "Göteborg"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Trinity College Dublin",
+    "aliases": [
+      "TCD",
+      "Trinity Dublin"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University College Dublin",
+    "aliases": [
+      "UCD",
+      "Dublin"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University College Cork",
+    "aliases": [
+      "UCC",
+      "Cork"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "National University of Ireland Galway",
+    "aliases": [
+      "NUI Galway",
+      "Galway"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Ghent University",
+    "aliases": [
+      "Ghent",
+      "UGent"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Université Libre de Bruxelles",
+    "aliases": [
+      "ULB",
+      "Brussels"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Université catholique de Louvain",
+    "aliases": [
+      "UCLouvain",
+      "Louvain"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Universidad Complutense de Madrid",
+    "aliases": [
+      "Complutense",
+      "Madrid"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Universitat de Barcelona",
+    "aliases": [
+      "Barcelona",
+      "UB"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Universidad Autónoma de Madrid",
+    "aliases": [
+      "UAM",
+      "Autónoma Madrid"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Universitat Politècnica de Catalunya",
+    "aliases": [
+      "UPC",
+      "Barcelona Tech"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Universidad de Valencia",
+    "aliases": [
+      "Valencia"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Universidad de Sevilla",
+    "aliases": [
+      "Seville",
+      "Sevilla"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Universidad de Granada",
+    "aliases": [
+      "Granada"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Universidad de Zaragoza",
+    "aliases": [
+      "Zaragoza"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Sapienza University of Rome",
+    "aliases": [
+      "Sapienza",
+      "Rome"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Politecnico di Milano",
+    "aliases": [
+      "Politecnico Milano",
+      "Milan Polytechnic"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Bologna",
+    "aliases": [
+      "Bologna"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Padua",
+    "aliases": [
+      "Padua",
+      "Padova"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Milan",
+    "aliases": [
+      "Milan",
+      "Milano"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Naples Federico II",
+    "aliases": [
+      "Naples",
+      "Federico II"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Turin",
+    "aliases": [
+      "Turin",
+      "Torino"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Vienna",
+    "aliases": [
+      "Vienna",
+      "Wien"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Vienna University of Technology",
+    "aliases": [
+      "TU Wien",
+      "TU Vienna"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Warsaw",
+    "aliases": [
+      "Warsaw"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Jagiellonian University",
+    "aliases": [
+      "Jagiellonian",
+      "Kraków"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Warsaw University of Technology",
+    "aliases": [
+      "Warsaw Tech",
+      "PW"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Charles University",
+    "aliases": [
+      "Charles Prague",
+      "Prague"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Lisbon",
+    "aliases": [
+      "Lisbon",
+      "ULisboa"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Porto",
+    "aliases": [
+      "Porto"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Lomonosov Moscow State University",
+    "aliases": [
+      "MSU Moscow",
+      "Moscow State"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Saint Petersburg State University",
+    "aliases": [
+      "SPbU",
+      "St Petersburg"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Science and Technology of China",
+    "aliases": [
+      "USTC",
+      "USTC China"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Fudan University",
+    "aliases": [
+      "Fudan"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Shanghai Jiao Tong University",
+    "aliases": [
+      "SJTU",
+      "Shanghai Jiao Tong"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Zhejiang University",
+    "aliases": [
+      "ZJU",
+      "Zhejiang"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Kyoto University",
+    "aliases": [
+      "Kyoto",
+      "Kyodai"
+    ],
+    "location": "Japan",
+    "country": "Japan"
+  },
+  {
+    "name": "Tokyo Institute of Technology",
+    "aliases": [
+      "Tokyo Tech",
+      "Tokodai"
+    ],
+    "location": "Japan",
+    "country": "Japan"
+  },
+  {
+    "name": "Osaka University",
+    "aliases": [
+      "Osaka",
+      "Handai"
+    ],
+    "location": "Japan",
+    "country": "Japan"
+  },
+  {
+    "name": "Tohoku University",
+    "aliases": [
+      "Tohoku"
+    ],
+    "location": "Japan",
+    "country": "Japan"
+  },
+  {
+    "name": "Nagoya University",
+    "aliases": [
+      "Nagoya"
+    ],
+    "location": "Japan",
+    "country": "Japan"
+  },
+  {
+    "name": "Yonsei University",
+    "aliases": [
+      "Yonsei"
+    ],
+    "location": "South Korea",
+    "country": "South Korea"
+  },
+  {
+    "name": "Korea University",
+    "aliases": [
+      "KU Korea"
+    ],
+    "location": "South Korea",
+    "country": "South Korea"
+  },
+  {
+    "name": "Pohang University of Science and Technology",
+    "aliases": [
+      "POSTECH",
+      "Pohang"
+    ],
+    "location": "Costa Rica",
+    "country": "Costa Rica"
+  },
+  {
+    "name": "Chinese University of Hong Kong",
+    "aliases": [
+      "CUHK",
+      "Chinese University Hong Kong"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "City University of Hong Kong",
+    "aliases": [
+      "CityU",
+      "City University Hong Kong"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Hong Kong Polytechnic University",
+    "aliases": [
+      "PolyU",
+      "Hong Kong PolyU"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "National Taiwan University",
+    "aliases": [
+      "NTU Taiwan",
+      "Taiwan University"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Indian Institute of Technology Bombay",
+    "aliases": [
+      "IIT Bombay",
+      "IITB"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Indian Institute of Technology Delhi",
+    "aliases": [
+      "IIT Delhi",
+      "IITD"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Indian Institute of Science",
+    "aliases": [
+      "IISc",
+      "IISc Bangalore"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Indian Institute of Technology Madras",
+    "aliases": [
+      "IIT Madras",
+      "IITM"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Indian Institute of Technology Kharagpur",
+    "aliases": [
+      "IIT Kharagpur",
+      "IIT-KGP"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Malaya",
+    "aliases": [
+      "UM",
+      "Malaya",
+      "Universiti Malaya",
+      "UM Malaysia"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Chulalongkorn University",
+    "aliases": [
+      "Chula",
+      "Chulalongkorn"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Mahidol University",
+    "aliases": [
+      "Mahidol"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Universidad de Buenos Aires",
+    "aliases": [
+      "UBA",
+      "Buenos Aires"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Universidade de São Paulo",
+    "aliases": [
+      "USP",
+      "São Paulo"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Universidade Estadual de Campinas",
+    "aliases": [
+      "Unicamp",
+      "Campinas"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Pontificia Universidad Católica de Chile",
+    "aliases": [
+      "UC Chile",
+      "PUC Chile",
+      "Católica Chile"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Universidad Nacional Autónoma de México",
+    "aliases": [
+      "UNAM",
+      "Mexico"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Tecnológico de Monterrey",
+    "aliases": [
+      "Tec de Monterrey",
+      "Monterrey"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Universidad de los Andes",
+    "aliases": [
+      "Uniandes",
+      "Andes Colombia"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Universidad de Chile",
+    "aliases": [
+      "Chile",
+      "U Chile"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Cape Town",
+    "aliases": [
+      "UCT",
+      "Cape Town"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of the Witwatersrand",
+    "aliases": [
+      "Wits",
+      "Wits University"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Stellenbosch University",
+    "aliases": [
+      "Stellenbosch"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "American University in Cairo",
+    "aliases": [
+      "AUC",
+      "Cairo"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Cairo University",
+    "aliases": [
+      "Cairo University"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Hebrew University of Jerusalem",
+    "aliases": [
+      "Hebrew University",
+      "HUJI"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Tel Aviv University",
+    "aliases": [
+      "Tel Aviv",
+      "TAU"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Technion – Israel Institute of Technology",
+    "aliases": [
+      "Technion",
+      "Israel Institute of Technology"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "King Abdullah University of Science and Technology",
+    "aliases": [
+      "KAUST",
+      "Saudi Arabia"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "King Saud University",
+    "aliases": [
+      "KSU",
+      "Riyadh"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Qatar University",
+    "aliases": [
+      "QU",
+      "Qatar"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "American University of Beirut",
+    "aliases": [
+      "AUB",
+      "Beirut"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "New York University Abu Dhabi",
+    "aliases": [
+      "NYU Abu Dhabi",
+      "NYUAD"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Khalifa University",
+    "aliases": [
+      "Khalifa",
+      "Abu Dhabi"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Nanjing University",
+    "aliases": [
+      "Nanjing",
+      "NJU"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Wuhan University",
+    "aliases": [
+      "Wuhan"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Sun Yat-sen University",
+    "aliases": [
+      "SYSU",
+      "Zhongshan"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Harbin Institute of Technology",
+    "aliases": [
+      "HIT",
+      "Harbin"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Xi'an Jiaotong University",
+    "aliases": [
+      "XJTU",
+      "Xi'an"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Tongji University",
+    "aliases": [
+      "Tongji"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Beijing Institute of Technology",
+    "aliases": [
+      "BIT",
+      "Beijing Tech"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Waseda University",
+    "aliases": [
+      "Waseda"
+    ],
+    "location": "Japan",
+    "country": "Japan"
+  },
+  {
+    "name": "Keio University",
+    "aliases": [
+      "Keio"
+    ],
+    "location": "Japan",
+    "country": "Japan"
+  },
+  {
+    "name": "Hokkaido University",
+    "aliases": [
+      "Hokkaido"
+    ],
+    "location": "Japan",
+    "country": "Japan"
+  },
+  {
+    "name": "Kyushu University",
+    "aliases": [
+      "Kyushu"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Hanyang University",
+    "aliases": [
+      "Hanyang"
+    ],
+    "location": "South Korea",
+    "country": "South Korea"
+  },
+  {
+    "name": "Sungkyunkwan University",
+    "aliases": [
+      "SKKU",
+      "Sungkyunkwan"
+    ],
+    "location": "South Korea",
+    "country": "South Korea"
+  },
+  {
+    "name": "Universiti Putra Malaysia",
+    "aliases": [
+      "UPM",
+      "Putra Malaysia"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Universiti Kebangsaan Malaysia",
+    "aliases": [
+      "UKM",
+      "National University Malaysia"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Universiti Sains Malaysia",
+    "aliases": [
+      "USM",
+      "Science Malaysia"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Chiang Mai University",
+    "aliases": [
+      "Chiang Mai"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Thammasat University",
+    "aliases": [
+      "Thammasat"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of the Philippines",
+    "aliases": [
+      "UP",
+      "UP Diliman"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Ateneo de Manila University",
+    "aliases": [
+      "Ateneo",
+      "Ateneo Manila"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Universitas Indonesia",
+    "aliases": [
+      "UI",
+      "Indonesia"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Bandung Institute of Technology",
+    "aliases": [
+      "ITB",
+      "Bandung"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Gadjah Mada University",
+    "aliases": [
+      "UGM",
+      "Gadjah Mada"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Colombo",
+    "aliases": [
+      "Colombo"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Tehran",
+    "aliases": [
+      "Tehran"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Sharif University of Technology",
+    "aliases": [
+      "Sharif",
+      "Sharif Tehran"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Bogaziçi University",
+    "aliases": [
+      "Bogazici",
+      "Istanbul Bogazici"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Koç University",
+    "aliases": [
+      "Koc",
+      "Koç"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Middle East Technical University",
+    "aliases": [
+      "METU",
+      "Ankara"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "Bilkent University",
+    "aliases": [
+      "Bilkent"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "American University of Sharjah",
+    "aliases": [
+      "AUS",
+      "Sharjah"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Johannesburg",
+    "aliases": [
+      "UJ",
+      "Johannesburg"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Pretoria",
+    "aliases": [
+      "Pretoria",
+      "UP South Africa"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Lagos",
+    "aliases": [
+      "Lagos"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Ibadan",
+    "aliases": [
+      "Ibadan"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Nairobi",
+    "aliases": [
+      "Nairobi"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Ghana",
+    "aliases": [
+      "Ghana"
+    ],
+    "location": "",
+    "country": ""
+  },
+  {
+    "name": "University of Dar es Salaam",
+    "aliases": [
+      "Dar es Salaam"
+    ],
+    "location": "Tanzania",
+    "country": "Tanzania"
+  },
+  {
+    "name": "Universidad de Montevideo",
+    "aliases": [
+      "Montevideo",
+      "UdelaR"
+    ],
+    "location": "Uruguay",
+    "country": "Uruguay"
+  },
+  {
+    "name": "Pontificia Universidad Católica del Perú",
+    "aliases": [
+      "PUCP",
+      "Lima Catholic"
+    ],
+    "location": "Peru",
+    "country": "Peru"
+  },
+  {
+    "name": "Universidad de Costa Rica",
+    "aliases": [
+      "UCR",
+      "Costa Rica"
+    ],
+    "location": "Costa Rica",
+    "country": "Costa Rica"
+  },
+  {
+    "name": "Tecnológico de Costa Rica",
+    "aliases": [
+      "TEC",
+      "Costa Rica Tech"
+    ],
+    "location": "Costa Rica",
+    "country": "Costa Rica"
+  },
+  {
+    "name": "The Royal Melbourne Institute of Technology (RMIT University)",
+    "aliases": [],
+    "country": "Australia",
+    "location": "Australia"
+  },
+  {
+    "name": "psb",
+    "aliases": []
+  },
+  {
+    "name": "james cook",
+    "aliases": []
+  },
+  {
+    "name": "PSB Academy",
+    "aliases": [],
+    "country": "Singapore",
+    "location": "Singapore"
+  }
+]

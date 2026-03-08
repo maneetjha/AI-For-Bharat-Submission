@@ -1,0 +1,64 @@
+{
+  "family": "ai-counsellor-backend",
+  "networkMode": "awsvpc",
+  "requiresCompatibilities": ["FARGATE"],
+  "cpu": "1024",
+  "memory": "2048",
+  "executionRoleArn": "arn:aws:iam::<ACCOUNT_ID>:role/ai-counsellor-ecs-execution-role",
+  "taskRoleArn": "arn:aws:iam::<ACCOUNT_ID>:role/ai-counsellor-ecs-task-role",
+  "containerDefinitions": [
+    {
+      "name": "backend",
+      "image": "<ACCOUNT_ID>.dkr.ecr.<REGION>.amazonaws.com/ai-counsellor-backend:latest",
+      "portMappings": [
+        {
+          "containerPort": 5001,
+          "protocol": "tcp"
+        }
+      ],
+      "essential": true,
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "/ecs/ai-counsellor-backend",
+          "awslogs-region": "<REGION>",
+          "awslogs-stream-prefix": "ecs"
+        }
+      },
+      "environment": [
+        { "name": "NODE_ENV", "value": "production" },
+        { "name": "PORT", "value": "5001" },
+        { "name": "AWS_REGION", "value": "<REGION>" },
+        { "name": "FRONTEND_URL", "value": "http://ai-counsellor-frontend-055316373867-prod.s3-website-us-east-1.amazonaws.com" },
+        { "name": "BEDROCK_AI_SEARCH_FALLBACK_MODEL_ID", "value": "amazon.nova-lite-v1:0" },
+        { "name": "ENABLE_REQUEST_METRICS", "value": "false" },
+        { "name": "SESSION_DB_POOL_MAX", "value": "3" },
+        { "name": "SESSION_DB_IDLE_TIMEOUT_MS", "value": "10000" },
+        { "name": "SESSION_DB_CONN_TIMEOUT_MS", "value": "10000" },
+        { "name": "PRISMA_TRANSIENT_RETRY_ATTEMPTS", "value": "2" },
+        { "name": "PRISMA_TRANSIENT_RETRY_DELAY_MS", "value": "180" },
+        { "name": "DOCUMENT_UPLOAD_MAX_BYTES", "value": "8388608" }
+      ],
+      "secrets": [
+        { "name": "DATABASE_URL", "valueFrom": "arn:aws:secretsmanager:<REGION>:<ACCOUNT_ID>:secret:ai-counsellor/database_url" },
+        { "name": "JWT_SECRET", "valueFrom": "arn:aws:secretsmanager:<REGION>:<ACCOUNT_ID>:secret:ai-counsellor/jwt_secret" },
+        { "name": "SESSION_SECRET", "valueFrom": "arn:aws:secretsmanager:<REGION>:<ACCOUNT_ID>:secret:ai-counsellor/session_secret" },
+        { "name": "BEDROCK_MODEL_ID", "valueFrom": "arn:aws:secretsmanager:<REGION>:<ACCOUNT_ID>:secret:ai-counsellor/bedrock_model_id" },
+        { "name": "BEDROCK_FALLBACK_MODEL_ID", "valueFrom": "arn:aws:secretsmanager:<REGION>:<ACCOUNT_ID>:secret:ai-counsellor/bedrock_fallback_model_id" },
+        { "name": "BEDROCK_AI_SEARCH_MODEL_ID", "valueFrom": "arn:aws:secretsmanager:<REGION>:<ACCOUNT_ID>:secret:ai-counsellor/bedrock_ai_search_model_id" },
+        { "name": "BEDROCK_DISCOVER_MODEL_ID", "valueFrom": "arn:aws:secretsmanager:<REGION>:<ACCOUNT_ID>:secret:ai-counsellor/bedrock_discover_model_id" },
+        { "name": "S3_DOCS_BUCKET", "valueFrom": "arn:aws:secretsmanager:<REGION>:<ACCOUNT_ID>:secret:ai-counsellor/s3_docs_bucket" },
+        { "name": "DYNAMODB_CHAT_MEMORY_TABLE", "valueFrom": "arn:aws:secretsmanager:<REGION>:<ACCOUNT_ID>:secret:ai-counsellor/dynamodb_chat_memory_table" },
+        { "name": "DYNAMODB_CACHE_TABLE", "valueFrom": "arn:aws:secretsmanager:<REGION>:<ACCOUNT_ID>:secret:ai-counsellor/dynamodb_cache_table" },
+        { "name": "GOOGLE_CLIENT_ID", "valueFrom": "arn:aws:secretsmanager:<REGION>:<ACCOUNT_ID>:secret:ai-counsellor/google_client_id" },
+        { "name": "GOOGLE_CLIENT_SECRET", "valueFrom": "arn:aws:secretsmanager:<REGION>:<ACCOUNT_ID>:secret:ai-counsellor/google_client_secret" },
+        { "name": "GOOGLE_CALLBACK_URL", "valueFrom": "arn:aws:secretsmanager:<REGION>:<ACCOUNT_ID>:secret:ai-counsellor/google_callback_url" },
+        { "name": "SENDGRID_API_KEY", "valueFrom": "arn:aws:secretsmanager:<REGION>:<ACCOUNT_ID>:secret:ai-counsellor/sendgrid_api_key" },
+        { "name": "SENDGRID_FROM", "valueFrom": "arn:aws:secretsmanager:<REGION>:<ACCOUNT_ID>:secret:ai-counsellor/sendgrid_from" },
+        { "name": "SENDGRID_REPLY_TO", "valueFrom": "arn:aws:secretsmanager:<REGION>:<ACCOUNT_ID>:secret:ai-counsellor/sendgrid_reply_to" },
+        { "name": "GMAIL_USER", "valueFrom": "arn:aws:secretsmanager:<REGION>:<ACCOUNT_ID>:secret:ai-counsellor/gmail_user" },
+        { "name": "GMAIL_APP_PASSWORD", "valueFrom": "arn:aws:secretsmanager:<REGION>:<ACCOUNT_ID>:secret:ai-counsellor/gmail_app_password" }
+      ]
+    }
+  ]
+}

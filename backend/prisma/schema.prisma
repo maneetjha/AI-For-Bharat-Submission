@@ -1,0 +1,300 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id                      String                  @id @default(uuid())
+  fullName                String
+  email                   String                  @unique
+  password                String?
+  googleId                String?                 @unique
+  emailVerified           Boolean                 @default(true)   // false for email signup until OTP verified; true for Google
+  otpCodeHash             String?                 // hashed OTP for email verification
+  otpExpiresAt            DateTime?               // OTP expiry (e.g. 10 min)
+  onboardingCompleted     Boolean                 @default(false)
+  createdAt               DateTime                @default(now())
+  updatedAt               DateTime                @updatedAt
+  lockedUniversities      LockedUniversity[]
+  profile                 Profile?
+  todos                   Todo[]
+  profileTodos            ProfileTodo[]
+  chatMessages            ChatMessage[]
+  universityRecommendations UniversityRecommendation[]
+  applicationTasks        ApplicationTask[]
+  universityStrategies    UniversityStrategy[]
+  applicationSopDrafts    ApplicationSopDraft[]
+  applicationResumes      ApplicationResume[]
+  applicationChecklistItems ApplicationChecklistItem[]
+  applicationInterviewSessions ApplicationInterviewSession[]
+  applicationDocuments    ApplicationDocument[]
+  aiMemory                AIMemory?
+
+  @@map("users")
+}
+
+model Profile {
+  id                 String    @id @default(uuid())
+  userId             String    @unique
+  gpa                Float?
+  createdAt          DateTime  @default(now())
+  updatedAt          DateTime  @updatedAt
+  budgetCurrency     String    @default("USD")
+  budgetMax          Float?
+  budgetMin          Float?
+  cgpaScale          String?
+  currentDegree      String
+  educationLevel     String
+  englishScore       Float?
+  englishStatus      String?
+  englishTest        String?
+  fundingType        String
+  gmatGre            String?
+  gmatGreScore       Float?
+  gmatGreStatus      String?
+  graduationYear     Int
+  intendedDegree     String
+  lorStatus          String?
+  major              String
+  preferredCountries String[]
+  researchExperience Boolean   @default(false)
+  resumeStatus       String?
+  sopStatus          String
+  targetField        String
+  targetIntakeSeason String?
+  targetIntakeYear   Int
+  workExperience     Int?
+  aiEvaluationCache  Json?
+  aiEvaluationDate   DateTime?
+  aiTodosCache       Json?    // Cached AI-generated todos
+  profileHash        String?
+  user               User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([targetField])
+  @@index([intendedDegree])
+  @@index([targetIntakeYear])
+  @@index([budgetMin, budgetMax])
+  @@index([preferredCountries])
+  @@map("profiles")
+}
+
+model UniversityRecommendation {
+  id              String   @id @default(uuid())
+  userId          String
+  universityId    String   // slug: "university-of-toronto"
+  universityName  String   // "University of Toronto"
+  country         String?
+  category        String   // "Dream" | "Target" | "Safe"
+  fitScore        Int      // 0-100
+  whyItFits       String   // AI-generated explanation
+  risks           String[] // Array of risk factors
+  acceptanceChance String  // "Low" | "Medium" | "High"
+  costLevel       String   // "Low" | "Medium" | "High"
+  costAnalysis    String?  // Detailed cost breakdown
+  tuition         Float?
+  livingCost      Float?
+  currency        String?
+  nextSteps       String?  // Recommended actions
+  chatMessageId   String?  // Link to chat message that generated this
+  createdAt       DateTime @default(now())
+  user            User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, universityId])
+  @@index([userId, category])
+  @@map("university_recommendations")
+}
+
+model LockedUniversity {
+  id                   String   @id @default(uuid())
+  userId               String
+  universityId         String
+  universityName       String?
+  lockedAt             DateTime @default(now())
+  applicationSubmitted Boolean  @default(false) // true when user marks application as submitted in Application Hub
+  user                 User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, universityId])
+  @@map("locked_universities")
+}
+
+model Todo {
+  id          String    @id @default(uuid())
+  userId      String
+  title       String
+  description String?
+  completed   Boolean   @default(false)
+  dueDate     DateTime?
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("todos")
+}
+
+model ProfileTodo {
+  id            String   @id @default(uuid())
+  userId        String
+  title         String
+  description   String?
+  category      String   // "Test" | "Profile" | "Documents" | "General"
+  completed     Boolean  @default(false)
+  isAiGenerated Boolean  @default(false)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("profile_todos")
+}
+
+model ChatMessage {
+  id        String   @id @default(uuid())
+  userId    String
+  role      String   // 'user' or 'assistant'
+  content   String
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@map("chat_messages")
+}
+
+model ApplicationTask {
+  id            String   @id @default(uuid())
+  userId        String
+  universityId  String   // slug, matches LockedUniversity.universityId
+  title         String
+  description   String?
+  priority      String   // High | Medium | Low
+  category      String   // Documentation | Test | SOP | Forms | Other
+  deadlineHint  String?
+  completed     Boolean  @default(false)
+  isAiGenerated Boolean  @default(false)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, universityId])
+  @@unique([userId, universityId, title])
+  @@map("application_tasks")
+}
+
+model UniversityStrategy {
+  id                String   @id @default(uuid())
+  userId            String
+  universityId      String
+  content           String   // Detailed strategy text
+  requiredDocuments Json?    // Array of document names/descriptions
+  timeline          Json?    // Array of timeline milestones
+  aiGuidance        Json?    // { sop: string[], exams: string[], forms: string[] } - AI guidance only, no submissions
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+  user              User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, universityId])
+  @@index([userId, universityId])
+  @@map("university_strategies")
+}
+
+model ApplicationSopDraft {
+  id          String   @id @default(uuid())
+  userId      String
+  universityId String
+  prompt      String   @default("")
+  draft       String   @default("")
+  pdfViewUrl  String?
+  lastSavedAt DateTime @default(now())
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, universityId])
+  @@index([userId, universityId])
+  @@map("application_sop_drafts")
+}
+
+model ApplicationResume {
+  id           String   @id @default(uuid())
+  userId       String
+  universityId String
+  data         Json
+  pdfViewUrl   String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, universityId])
+  @@index([userId, universityId])
+  @@map("application_resumes")
+}
+
+model ApplicationDocument {
+  id           String   @id @default(uuid())
+  userId       String
+  universityId String?
+  docType      String
+  fileName     String
+  mimeType     String
+  sizeBytes    Int
+  storageKey   String
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, universityId, createdAt])
+  @@map("application_documents")
+}
+
+model ApplicationChecklistItem {
+  id           String   @id @default(uuid())
+  userId       String
+  universityId String
+  itemKey      String
+  label        String
+  done         Boolean  @default(false)
+  linkRoute    String?
+  sortOrder    Int      @default(0)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, universityId, itemKey])
+  @@index([userId, universityId, sortOrder])
+  @@map("application_checklist_items")
+}
+
+model ApplicationInterviewSession {
+  id           String   @id @default(uuid())
+  userId       String
+  universityId String
+  focus        String
+  status       String   @default("started")
+  summary      String?
+  startedAt    DateTime @default(now())
+  endedAt      DateTime?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, universityId, startedAt])
+  @@map("application_interview_sessions")
+}
+
+model AIMemory {
+  id                String   @id @default(uuid())
+  userId            String   @unique
+  condensedProfile  String   // Condensed profile summary (max 150 chars)
+  currentStage      String   // Current stage
+  shortlistedUnis   String[] // Array of university names
+  lockedUnis        String[] // Array of locked university names
+  keyPreferences    Json?    // Key preferences (countries, budget range, etc.)
+  lastUpdated       DateTime @default(now()) @updatedAt
+  user              User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("ai_memory")
+}
